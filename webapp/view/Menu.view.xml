@@ -1,0 +1,22 @@
+<mvc:View
+  controllerName="degrupo.app.controller.Menu"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page id="menuPage" title="Menú principal">
+    <content>
+      <List
+        id="menuList"
+        items="{menuModel>/}"
+        mode="SingleSelectMaster"
+        includeItemInSelection="true"
+        itemPress=".onMenuPress">
+
+        <StandardListItem
+          title="{menuModel>NombreMenu}"
+          icon="{menuModel>Icono}"
+          type="Active" />
+      </List>
+    </content>
+  </Page>
+</mvc:View>
